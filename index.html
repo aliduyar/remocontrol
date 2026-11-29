@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RemoControl — Remote for Mac</title>
+  <meta name="description" content="Turn your iPhone into a remote for your Mac: play, pause, volume, seek, trackpad, keyboard and a sleep timer.">
+  <link rel="icon" href="icon.png">
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="lang.js"></script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="./"><img src="icon.png" alt=""><span>RemoControl</span></a>
+      <button class="lang-toggle" type="button" onclick="toggleLanguage()">
+        <span lang="en">Türkçe</span><span lang="tr">English</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <img class="icon" src="icon.png" alt="RemoControl">
+        <h1>RemoControl</h1>
+        <p class="tagline">
+          <span lang="en">Your iPhone becomes a remote for your Mac. Control movies and videos from the couch.</span>
+          <span lang="tr">iPhone'unuz Mac'inizin kumandası olsun. Film ve videoları kanepeden yönetin.</span>
+        </p>
+        <div class="buttons" id="mac">
+          <a class="btn primary" href="https://github.com/aliduyar/remocontrol/releases/latest/download/RemoControl.dmg">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>
+            <span lang="en">Download for Mac</span><span lang="tr">Mac için indir</span>
+          </a>
+          <span class="btn secondary">
+            <span lang="en">iPhone app · Coming soon to the App Store</span>
+            <span lang="tr">iPhone uygulaması · Yakında App Store'da</span>
+          </span>
+        </div>
+        <p class="fine">
+          <span lang="en">Free · macOS 14 or later · Apple silicon &amp; Intel</span>
+          <span lang="tr">Ücretsiz · macOS 14 veya üzeri · Apple silicon ve Intel</span>
+        </p>
+      </section>
+
+      <section>
+        <h2><span lang="en">Set up in a minute</span><span lang="tr">Bir dakikada kurulum</span></h2>
+        <div class="grid steps">
+          <div class="card">
+            <h3><span lang="en">Install the Mac app</span><span lang="tr">Mac uygulamasını kurun</span></h3>
+            <p>
+              <span lang="en">Open the downloaded file and drag RemoControl to Applications. It lives in your menu bar.</span>
+              <span lang="tr">İndirilen dosyayı açın, RemoControl'ü Uygulamalar klasörüne sürükleyin. Menü çubuğunda çalışır.</span>
+            </p>
+          </div>
+          <div class="card">
+            <h3><span lang="en">Allow Accessibility</span><span lang="tr">Erişilebilirlik izni verin</span></h3>
+            <p>
+              <span lang="en">macOS asks once so RemoControl can press play, pause and the arrow keys for you.</span>
+              <span lang="tr">macOS bir kez sorar; böylece RemoControl sizin yerinize oynat, duraklat ve ok tuşlarına basabilir.</span>
+            </p>
+          </div>
+          <div class="card">
+            <h3><span lang="en">Pair your iPhone</span><span lang="tr">iPhone'u eşleştirin</span></h3>
+            <p>
+              <span lang="en">Open RemoControl on your iPhone on the same Wi-Fi and enter the 4-digit code shown on your Mac.</span>
+              <span lang="tr">Aynı Wi-Fi'deki iPhone'da RemoControl'ü açın ve Mac'te görünen 4 haneli kodu girin.</span>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2><span lang="en">Everything you need on the couch</span><span lang="tr">Kanepede ihtiyacınız olan her şey</span></h2>
+        <div class="grid">
+          <div class="card">
+            <div class="emoji">⏯️</div>
+            <h3><span lang="en">Playback</span><span lang="tr">Oynatma</span></h3>
+            <p><span lang="en">Play, pause and skip 5–10 seconds in YouTube, Netflix, VLC, IINA and more.</span><span lang="tr">YouTube, Netflix, VLC, IINA ve daha fazlasında oynat, duraklat, 5–10 sn atla.</span></p>
+          </div>
+          <div class="card">
+            <div class="emoji">🔊</div>
+            <h3><span lang="en">Volume</span><span lang="tr">Ses</span></h3>
+            <p><span lang="en">Change the Mac volume with buttons or a live slider, or mute it instantly.</span><span lang="tr">Mac sesini tuşlarla ya da canlı kaydırıcıyla ayarlayın, anında kısın.</span></p>
+          </div>
+          <div class="card">
+            <div class="emoji">🌙</div>
+            <h3><span lang="en">Sleep timer</span><span lang="tr">Uyku zamanlayıcısı</span></h3>
+            <p><span lang="en">Fall asleep to a movie: RemoControl fades the volume, pauses and puts your Mac to sleep.</span><span lang="tr">Film izlerken uyuyakalın: RemoControl sesi yavaşça kısar, duraklatır ve Mac'i uyutur.</span></p>
+          </div>
+          <div class="card">
+            <div class="emoji">🖱️</div>
+            <h3><span lang="en">Trackpad</span><span lang="tr">Dokunmatik yüzey</span></h3>
+            <p><span lang="en">Move the pointer, click, drag and scroll with natural, accelerated gestures.</span><span lang="tr">İmleci hareket ettirin, tıklayın, sürükleyin ve doğal hareketlerle kaydırın.</span></p>
+          </div>
+          <div class="card">
+            <div class="emoji">⌨️</div>
+            <h3><span lang="en">Keyboard &amp; voice</span><span lang="tr">Klavye ve ses</span></h3>
+            <p><span lang="en">Type searches with your iPhone keyboard, or hold the mic and just say it.</span><span lang="tr">Aramaları iPhone klavyesiyle yazın ya da mikrofona basılı tutup söyleyin.</span></p>
+          </div>
+          <div class="card">
+            <div class="emoji">🔒</div>
+            <h3><span lang="en">Private by design</span><span lang="tr">Gizlilik öncelikli</span></h3>
+            <p><span lang="en">Works only on your local network. No account, no tracking, no data collection.</span><span lang="tr">Yalnızca yerel ağınızda çalışır. Hesap yok, takip yok, veri toplama yok.</span></p>
+          </div>
+        </div>
+      </section>
+
+      <section id="support">
+        <h2><span lang="en">Support</span><span lang="tr">Destek</span></h2>
+        <details>
+          <summary><span lang="en">My iPhone can't find my Mac</span><span lang="tr">iPhone Mac'imi bulamıyor</span></summary>
+          <p>
+            <span lang="en">Make sure RemoControl is running on your Mac (menu bar icon), both devices are on the same Wi-Fi network, and Local Network access is on in iPhone Settings › RemoControl.</span>
+            <span lang="tr">Mac'te RemoControl'ün çalıştığından (menü çubuğu simgesi), iki cihazın aynı Wi-Fi'de olduğundan ve iPhone Ayarlar › RemoControl › Yerel Ağ izninin açık olduğundan emin olun.</span>
+          </p>
+        </details>
+        <details>
+          <summary><span lang="en">Buttons don't do anything</span><span lang="tr">Tuşlar bir şey yapmıyor</span></summary>
+          <p>
+            <span lang="en">Turn on RemoControl in System Settings › Privacy &amp; Security › Accessibility on your Mac. After an update, turn it off and on again.</span>
+            <span lang="tr">Mac'te Sistem Ayarları › Gizlilik ve Güvenlik › Erişilebilirlik bölümünde RemoControl'ü açın. Güncellemeden sonra kapatıp yeniden açın.</span>
+          </p>
+        </details>
+        <details>
+          <summary><span lang="en">The volume can't be changed</span><span lang="tr">Ses ayarlanamıyor</span></summary>
+          <p>
+            <span lang="en">macOS can't control the volume of HDMI or DisplayPort monitors. In the iPhone app choose Settings › Up / down › Player volume.</span>
+            <span lang="tr">macOS, HDMI veya DisplayPort monitörlerin sesini kontrol edemez. iPhone uygulamasında Ayarlar › Yukarı / aşağı › Oynatıcı sesi seçin.</span>
+          </p>
+        </details>
+        <p class="fine" style="text-align:center">
+          <span lang="en">Still stuck? <a href="https://github.com/aliduyar/remocontrol/issues">Open a support request</a>.</span>
+          <span lang="tr">Sorun devam mı ediyor? <a href="https://github.com/aliduyar/remocontrol/issues">Destek talebi açın</a>.</span>
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <span>© 2026 RemoControl</span>
+      <nav>
+        <a href="privacy.html"><span lang="en">Privacy Policy</span><span lang="tr">Gizlilik Politikası</span></a>
+        <a href="#support"><span lang="en">Support</span><span lang="tr">Destek</span></a>
+      </nav>
+    </footer>
+  </div>
+</body>
+</html>
