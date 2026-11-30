@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>RemoControl</title>
+    <link>https://aliduyar.github.io/remocontrol/appcast.xml</link>
+    <item>
+      <title>RemoControl 1.0.1</title>
+      <pubDate>Mon, 30 Nov 2026 07:07:29 +0000</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/aliduyar/remocontrol/releases/download/v1.0.1/RemoControl.dmg" type="application/octet-stream" sparkle:edSignature="AkCBbq+93mzHO3DHFbnx4AYTyrwwopTUVj7i2R/kdofn+9d5Ew5Rcdb9+uIcX6/xWgntK0lSrtLuaQcwXnAXBw==" length="2624926" />
+    </item>
+  </channel>
+</rss>
